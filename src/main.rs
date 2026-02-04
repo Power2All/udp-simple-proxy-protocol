@@ -28,6 +28,8 @@ ENVIRONMENT VARIABLES (when no config file is provided):
     SPP_LISTEN_ADDR        Listen address (e.g., 0.0.0.0:5000)
     SPP_UPSTREAM_ADDR      Upstream address (e.g., 127.0.0.1:25565)
     SPP_SESSION_TIMEOUT    Session timeout in seconds (default: 60)
+    SPP_ALLOWED_PROXIES    Comma-separated CIDR ranges for allowed proxies
+                           (e.g., 10.0.0.0/8,192.168.0.0/16,2001:db8::/32)
     SPP_LOG_LEVEL          Log level: trace, debug, info, warn, error (default: info)
     SPP_LOG_JSON           Set to any value to enable JSON logging
 

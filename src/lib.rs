@@ -49,6 +49,6 @@ pub mod config;
 pub mod proxy;
 pub mod spp;
 
-pub use config::{Config, ProxyConfig};
+pub use config::{AllowedProxies, Config, ProxyConfig};
 pub use proxy::UdpProxy;
 pub use spp::{SppHeader, SPP_HEADER_SIZE, SPP_MAGIC};

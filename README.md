@@ -9,6 +9,7 @@ A Rust implementation of Cloudflare's Simple Proxy Protocol for UDP traffic. Thi
 - **Multiple proxy instances**: Configure multiple listen/upstream pairs
 - **Session management**: Efficient handling of client sessions with configurable timeouts
 - **IPv4 and IPv6** support (IPv4 addresses are mapped to IPv6 format per RFC 4291)
+- **Allowed Proxy**: Use CIDR IP format to allow IP ranges to be allowed to apply the header, or drop the request
 
 ## Simple Proxy Protocol Format
 
