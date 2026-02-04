@@ -1,0 +1,34 @@
+[package]
+name = "udp-simple-proxy-protocol"
+version = "0.1.0"
+edition = "2024"
+authors = ["Power2All <info@power2all.com>"]
+description = "UDP implementation Cloudflare's Simple Proxy Protocol"
+license = "MIT"
+repository = "https://github.com/power2all/udp-simple-proxy-protocol"
+keywords = ["proxy", "udp", "cloudflare", "spp"]
+categories = ["network-programming"]
+
+[dependencies]
+tokio = { version = "^1.49", features = ["full"] }
+tracing = "^0.1"
+tracing-subscriber = { version = "^0.3", features = ["env-filter"] }
+serde = { version = "^1.0", features = ["derive"] }
+toml = "^0.9"
+thiserror = "^2.0"
+anyhow = "^1.0"
+bytes = "^1.11"
+socket2 = { version = "^0.6", features = ["all"] }
+
+[dev-dependencies]
+tokio-test = "^0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[[bin]]
+name = "udp-spp-proxy"
+path = "src/main.rs"

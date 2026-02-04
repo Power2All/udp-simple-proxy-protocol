@@ -1,0 +1,38 @@
+# UDP Simple Proxy Protocol - Example Configuration
+#
+# This file configures the UDP proxy with Simple Proxy Protocol support.
+# Copy this file to config.toml and modify as needed.
+
+# Logging configuration
+[logging]
+# Log level: trace, debug, info, warn, error
+level = "info"
+# Enable JSON logging format (useful for log aggregation)
+json = false
+
+# Proxy configurations
+# You can define multiple proxies by adding more [[proxies]] sections
+
+# Example: Game server proxy (Minecraft)
+[[proxies]]
+# Address to listen on for incoming UDP packets
+listen_addr = "0.0.0.0:25565"
+
+# Upstream server address to forward packets to
+upstream_addr = "127.0.0.1:25566"
+
+# Session timeout in seconds (default: 60)
+# After this time of inactivity, the client session is removed
+session_timeout_secs = 120
+
+# Example: Voice chat proxy
+# [[proxies]]
+# listen_addr = "0.0.0.0:9987"
+# upstream_addr = "127.0.0.1:9988"
+# session_timeout_secs = 300
+
+# Example: DNS proxy
+# [[proxies]]
+# listen_addr = "0.0.0.0:53"
+# upstream_addr = "127.0.0.1:5353"
+# session_timeout_secs = 30
